@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #e8f5e9;font-family: Arial, sans-serif;
+}
+.card{
+    background-color: lightblue; max-width: 500px; margin: 80px auto; 
+    padding: 20%; border-radius:
+    12px;text-align: center;
+    margin-bottom: 20%;
+}
+h1{
+    color: greenyellow;
+}
+h2{
+    color: seagreen;
+}
+ul {
+    list-style: none;
+    
+    
+
+    
+    
+}
+a{
+    text-decoration: none;
+}
+
+.myskill{
+    color: blue;
+}
+.mycontact{
+    color:blueviolet;
+}
